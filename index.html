@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>ช่อหอม บางแสน Pricelist</title>
+<meta name="claude:search" content="สมุดราคาร้านดอกไม้แบบพลิกหน้าได้ มีแท็บหมวดด้านข้าง หน้าละ 9 รูป กดดูรูปเพิ่ม ใส่ตะกร้า แนบสลิป และเปิดแชท Facebook เพื่อสั่งซื้อ A flip-book flower shop price list, like a photocard binder, with cart and checkout.">
+<meta name="description" content="สมุดราคาดอกไม้ ร้านช่อหอม บางแสน เลือกแบบ ใส่ตะกร้า แล้วสั่งผ่านแชท Facebook">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#8cc4ea">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ดอกไม้ทั้งหมดในเว็บวาดด้วย SVG ชุดนี้ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="f-blossom" viewBox="0 0 100 100">
+    <g fill="#f7a9bd"><path id="bp" d="M50 50C30 40 28 12 44 9q6-1 6 5 0-6 6-5C72 12 70 40 50 50Z"/><use href="#bp" transform="rotate(72 50 50)"/><use href="#bp" transform="rotate(144 50 50)"/><use href="#bp" transform="rotate(216 50 50)"/><use href="#bp" transform="rotate(288 50 50)"/></g>
+    <g fill="#e87a9a"><path id="bi" d="M50 50q-7-10 0-22 7 12 0 22Z"/><use href="#bi" transform="rotate(72 50 50)"/><use href="#bi" transform="rotate(144 50 50)"/><use href="#bi" transform="rotate(216 50 50)"/><use href="#bi" transform="rotate(288 50 50)"/></g>
+    <circle cx="50" cy="50" r="8" fill="#f2b632"/><circle cx="47.500" cy="47.500" r="3" fill="#ffe08a"/>
+  </symbol>
+  <symbol id="f-lotus" viewBox="0 0 100 100">
+    <path d="M50 76C24 72 10 54 8 36c18 2 34 14 42 40Z" fill="#3f7fe0"/><path d="M50 76c26-4 40-22 42-40-18 2-34 14-42 40Z" fill="#3f7fe0"/>
+    <path d="M50 78C30 66 24 44 30 24c14 8 22 28 20 54Z" fill="#6aa9f0"/><path d="M50 78c20-12 26-34 20-54-14 8-22 28-20 54Z" fill="#5a9aea"/>
+    <path d="M50 80C36 62 36 32 50 12c14 20 14 50 0 68Z" fill="#a9d3fa"/><path d="M50 74V36" stroke="#6aa9f0" stroke-width="2.500" stroke-linecap="round"/>
+    <path d="M14 82q18-9 36 0t36 0q-18 13-36 6-18 7-36-6Z" fill="#7cb342"/>
+  </symbol>
+  <symbol id="f-daisy" viewBox="0 0 100 100">
+    <g fill="#ffd873"><path id="dp" d="M50 50C39 38 40 14 50 9c10 5 11 29 0 41Z"/><use href="#dp" transform="rotate(45 50 50)"/><use href="#dp" transform="rotate(90 50 50)"/><use href="#dp" transform="rotate(135 50 50)"/><use href="#dp" transform="rotate(180 50 50)"/><use href="#dp" transform="rotate(225 50 50)"/><use href="#dp" transform="rotate(270 50 50)"/><use href="#dp" transform="rotate(315 50 50)"/></g>
+    <circle cx="50" cy="50" r="12" fill="#d9902a"/><circle cx="46" cy="46" r="4" fill="#f4bd5c"/>
+  </symbol>
+  <symbol id="f-leaf" viewBox="0 0 100 100">
+    <path d="M50 92C50 66 50 44 52 14" stroke="#5b962e" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <g fill="#8cc152"><path d="M52 34C36 34 28 24 26 12c15 0 26 8 26 22Z"/><path d="M50 58C32 60 20 50 16 36c17-1 33 6 34 22Z"/><path d="M50 80c-16 4-28-4-34-16 16-3 31 2 34 16Z"/></g>
+    <g fill="#6fa83a"><path d="M52 46c14-1 24-11 26-24-15 0-27 10-26 24Z"/><path d="M50 70c18 0 30-12 34-26-18 0-34 9-34 26Z"/></g>
+  </symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10h16l-1.700 9.200a1 1 0 0 1-1 .8H6.700a1 1 0 0 1-1-.8L4 10Z"/><path d="M8 10l3-6M16 10l-3-6M9.500 13.500v3M14.500 13.500v3"/></g></symbol>
+</svg>
+
+<div class="scene" aria-hidden="true">
+  <svg class="wave w1" viewBox="0 0 2400 200" preserveAspectRatio="none"><path d="M0 60Q150 0 300 60T600 60 900 60 1200 60 1500 60 1800 60 2100 60 2400 60V200H0Z"/></svg>
+  <svg class="wave w2" viewBox="0 0 2400 200" preserveAspectRatio="none"><path d="M0 60Q150 10 300 60T600 60 900 60 1200 60 1500 60 1800 60 2100 60 2400 60V200H0Z"/></svg>
+  <div id="petals"></div>
+</div>
+
+<header class="top">
+  <button class="brand" data-act="cover" aria-label="กลับไปหน้าปก"><img src="assets/logo.webp" alt="" width="42" height="42"><h1>ช่อหอม บางแสน</h1></button>
+  <button class="cartbtn" id="cartBtn" data-act="cart"><svg><use href="#i-cart"/></svg><span>ตะกร้า</span><b id="cartN" hidden>0</b></button>
+</header>
+
+<main id="stage">
+  <div class="book closed" id="book">
+    <nav class="tabs" id="tabs" aria-label="หมวดดอกไม้"></nav>
+    <div class="side left" id="L"></div>
+    <div class="side right" id="R"></div>
+    <div class="rings" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  </div>
+</main>
+
+<footer class="pager">
+  <button id="prev" data-act="prev" aria-label="หน้าก่อนหน้า"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <span id="pageNo" aria-live="polite"></span>
+  <button id="next" data-act="next" aria-label="หน้าถัดไป"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</footer>
+
+<div class="adminbar" id="adminbar" hidden>
+  <strong>โหมดร้าน</strong>
+  <button data-act="tabsdlg">จัดการแท็บ</button>
+  <button data-act="shopdlg">ตั้งค่าร้าน</button>
+  <button data-act="preview" id="previewBtn">ดูแบบลูกค้า</button>
+  <button data-act="export" class="gold">ส่งออกไฟล์เว็บ</button>
+</div>
+
+<!-- ดูรูปสินค้า -->
+<dialog id="viewer" class="viewer" data-light aria-label="รายละเอียดสินค้า">
+  <button class="x" data-close aria-label="ปิด">×</button>
+  <div class="vphotos"><div class="track" id="vTrack" tabindex="0"></div><div class="thumbs" id="vThumbs"></div></div>
+  <div class="vinfo"><h2 id="vName"></h2><p class="vprice" id="vPrice"></p><p id="vDetail"></p>
+    <div class="buy" id="vBuy"><div class="qty"><button data-q="-1" aria-label="ลดจำนวน">−</button><output id="vQty">1</output><button data-q="1" aria-label="เพิ่มจำนวน">+</button></div>
+    <button class="btn" id="vAdd">ใส่ตะกร้า</button></div></div>
+</dialog>
+
+<!-- ตะกร้า → ข้อมูลจัดส่ง+สลิป → ส่งแชท -->
+<dialog id="cart" class="drawer" data-light aria-label="ตะกร้า">
+  <button class="x" data-close aria-label="ปิด">×</button>
+  <section id="stepCart"><h2>ตะกร้าของคุณ</h2><ul id="cartList"></ul>
+    <div class="foot" id="cartFoot"><p class="sum"><span>ยอดรวม</span><b id="cartSum"></b></p><button class="btn" id="toForm">ไปกรอกข้อมูลสั่งซื้อ</button></div></section>
+  <form id="stepForm" hidden novalidate>
+    <button type="button" class="link" id="backCart">‹ กลับไปแก้ตะกร้า</button>
+    <h2>ข้อมูลสั่งซื้อ</h2>
+    <label>ชื่อผู้สั่ง<input id="oName" autocomplete="name" maxlength="80" required></label>
+    <label>เบอร์โทร<input id="oPhone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" required></label>
+    <fieldset class="seg"><legend>รับดอกไม้</legend><label><input type="radio" name="how" id="oPick" value="รับเองที่ร้าน" checked><span>รับเองที่ร้าน</span></label><label><input type="radio" name="how" id="oShip" value="จัดส่ง"><span>ให้ร้านจัดส่ง</span></label></fieldset>
+    <label id="addrL" hidden>ที่อยู่จัดส่ง<textarea id="oAddr" rows="2" maxlength="300" autocomplete="street-address"></textarea></label>
+    <div class="two"><label>วันที่รับ<input id="oDate" type="date" required></label><label>เวลา<input id="oTime" type="time"></label></div>
+    <label>ข้อความบนการ์ด (ถ้ามี)<textarea id="oCard" rows="2" maxlength="200"></textarea></label>
+    <label>หมายเหตุถึงร้าน (ถ้ามี)<textarea id="oNote" rows="2" maxlength="200"></textarea></label>
+    <div class="pay"><h3>โอนเงิน <b id="payAmt"></b></h3><div id="payInfo"></div></div>
+    <label class="slip" for="oSlip"><input id="oSlip" type="file" accept="image/*"><img id="slipImg" alt="สลิปที่แนบ" hidden><span id="slipTxt">แตะเพื่อแนบสลิปโอนเงิน</span></label>
+    <p class="err" id="oErr" role="alert"></p>
+    <button class="btn" id="oGo">ยืนยันสั่งซื้อ</button>
+  </form>
+  <section id="stepDone" hidden><svg class="bloom"><use href="#f-lotus"/></svg><h2 id="dHead" tabindex="-1"></h2><p id="dMsg"></p>
+    <a class="btn fb" id="dChat" target="_blank" rel="noopener">เปิดแชท Facebook ของร้าน</a>
+    <button class="btn line" id="dShare" hidden>แชร์สลิปเข้า Messenger</button>
+    <button class="btn line" id="dCopy">คัดลอกรายละเอียดออเดอร์</button>
+    <pre id="dText"></pre></section>
+</dialog>
+
+<!-- โหมดร้าน: แก้สินค้า -->
+<dialog id="editor" class="sheet" aria-label="แก้ไขสินค้า">
+  <button class="x" data-close aria-label="ปิดโดยไม่บันทึก">×</button>
+  <form id="edForm"><h2 id="edHead"></h2>
+    <p class="hint">ใส่ได้สูงสุด 4 รูป แตะ “ใช้เป็นปก” เพื่อเลือกรูปที่โชว์ในสมุด</p>
+    <div class="slots" id="edSlots"></div><input type="file" id="edFile" accept="image/*" multiple hidden>
+    <label>ชื่อสินค้า<input id="edName" maxlength="60"></label>
+    <label>ราคา (บาท)<input id="edPrice" type="number" inputmode="decimal" min="0" step="any" placeholder="เว้นว่าง = สอบถามราคา"></label>
+    <label>รายละเอียด<textarea id="edDetail" rows="3" maxlength="500"></textarea></label>
+    <label class="chk"><input type="checkbox" id="edOut"> สินค้าหมดชั่วคราว</label>
+    <p class="err" id="edErr" role="alert"></p>
+    <div class="row"><button class="btn" id="edSave">บันทึก</button><button type="button" class="btn line danger" id="edDel">ลบสินค้า</button></div></form>
+</dialog>
+
+<!-- โหมดร้าน: แท็บ -->
+<dialog id="tabsdlg" class="sheet" data-light aria-label="จัดการแท็บ">
+  <button class="x" data-close aria-label="ปิด">×</button><h2>จัดการแท็บ</h2>
+  <p class="hint">แตะวงกลมสีเพื่อเปลี่ยนสี แต่ละหน้าใส่สินค้าได้ 9 ช่อง</p>
+  <ul id="tabList"></ul><button class="btn line" id="tabAdd">เพิ่มแท็บ</button>
+</dialog>
+
+<!-- โหมดร้าน: ตั้งค่า -->
+<dialog id="shopdlg" class="sheet" aria-label="ตั้งค่าร้าน">
+  <button class="x" data-close aria-label="ปิดโดยไม่บันทึก">×</button>
+  <form id="shForm"><h2>ตั้งค่าร้าน</h2>
+    <label>ข้อความบนหน้าปก<input id="shCover" maxlength="24"></label>
+    <label>ชื่อผู้ใช้เพจ Facebook หรือลิงก์เพจ<input id="shPage" placeholder="เช่น facebook.com/ชื่อเพจ" autocapitalize="off"></label>
+    <div class="two"><label>ธนาคาร / พร้อมเพย์<input id="shBank" maxlength="40"></label><label>เลขบัญชี<input id="shAcc" maxlength="30" inputmode="numeric"></label></div>
+    <label>ชื่อบัญชี<input id="shAccName" maxlength="60"></label>
+    <label class="slip" for="shQr"><input type="file" id="shQr" accept="image/*"><img id="shQrImg" alt="QR รับเงิน" hidden><span id="shQrTxt">แตะเพื่อใส่รูป QR รับเงิน</span></label>
+    <label>ลิงก์ระบบรับสลิปอัตโนมัติ (Apps Script)<input id="shEnd" type="url" placeholder="https://script.google.com/macros/s/…/exec"></label>
+    <p class="hint">วิธีสร้างลิงก์นี้อยู่ในไฟล์ README.md ถ้าเว้นว่าง ลูกค้าจะต้องแนบสลิปในแชทเอง</p>
+    <p class="err" id="shErr" role="alert"></p>
+    <button class="btn">บันทึก</button>
+    <button type="button" class="link danger" id="shReset">ทิ้งฉบับร่าง แล้วโหลดข้อมูลจากเว็บใหม่</button></form>
+</dialog>
+
+<div id="toast" role="status"></div>
+<script src="js/store.js"></script>
+<script src="js/book.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/admin.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

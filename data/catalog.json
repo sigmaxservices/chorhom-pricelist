@@ -1,0 +1,20 @@
+{
+  "published": false,
+  "shop": {
+    "name": "ช่อหอม บางแสน",
+    "coverTitle": "Pricelist",
+    "page": "",
+    "bank": "",
+    "accountNo": "",
+    "accountName": "",
+    "qr": "",
+    "endpoint": ""
+  },
+  "tabs": [
+    { "id": "t1", "name": "ช่อดอกไม้", "color": 0, "pages": [[], []] },
+    { "id": "t2", "name": "แจกัน", "color": 1, "pages": [[]] },
+    { "id": "t3", "name": "กล่องดอกไม้", "color": 2, "pages": [[]] },
+    { "id": "t4", "name": "ช่อรับปริญญา", "color": 3, "pages": [[]] },
+    { "id": "t5", "name": "งานพิธี", "color": 4, "pages": [[]] }
+  ]
+}
